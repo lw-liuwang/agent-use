@@ -9,3 +9,4 @@ Each skill folder should include a `SKILL.md` file with its purpose, inputs, ste
 | Skill | Purpose |
 | --- | --- |
 | [task-planner](task-planner/SKILL.md) | Create task plans, update local progress, and check task dependencies. |
+| [wangchu-reporting](wangchu-reporting/SKILL.md) | Turn work records into reports for managers and performance reviews. |

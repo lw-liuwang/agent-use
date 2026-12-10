@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wangchu Reporting"
+  short_description: "Turn work records into reports for managers"
+  default_prompt: "Use $wangchu-reporting to draft a report for my manager from these work notes."
