@@ -1,0 +1,3 @@
+interface:
+  display_name: "Task Planner"
+  short_description: "Create task plans and track local progress"
